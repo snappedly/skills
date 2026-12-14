@@ -22,7 +22,7 @@ Carry out the plan this conversation settled on, or a tracker issue the user nam
 
    Brief each worker with its plan lines, each ticket's brief or body, owned files, and contracts to preserve. Include resource constraints and supported isolation settings from `workflow.md`'s Concurrent runs section and the check configuration. For a UI piece, include the `frontend.md` conventions. Supply `tdd` for verification scope. Without it, tell workers to test changed logic at existing seams and inspect presentation edits visually.
 
-   Each worker implements its piece, runs focused checks and their prerequisite builds, inspects its diff, and commits in its worktree. It returns the commit, changed paths, check results, and blockers. The commit is a handoff. Cleanup and review run once on the combined change in step 7.
+   Each worker implements its piece, runs focused checks and their prerequisite builds, inspects its diff, and commits in its worktree. It returns the commit, changed paths, check results, blockers, and the approaches it dropped and shortcuts it took. The commit is a handoff. Cleanup and review run once on the combined change in step 7.
 
    Run checks with isolated resources in parallel. Defer checks that still share resources to step 7, where `code-cleanup` handles locks and collisions. Required full suites and final builds run on the combined change, unless repository policy requires them earlier.
 

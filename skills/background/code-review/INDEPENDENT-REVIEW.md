@@ -38,7 +38,7 @@ Report observed failures and timeouts separately from their causes. State a caus
 
 ## Aggregate and follow up
 
-The caller begins fixes only after every reviewer has returned or its cancellation is confirmed and every missing axis has a coverage disposition. Return Validation (the check record and its gaps), Standards, Spec, and applicable Interface results as separate sections, with counts, skip reasons, and finding dispositions, preserving each axis's conclusions.
+The caller begins fixes only after every reviewer has returned or its cancellation is confirmed and every missing axis has a coverage disposition. Return Validation (the check record and its gaps), Standards, Spec, applicable Interface, and your Hindsight results as separate sections, with counts, skip reasons, and finding dispositions, preserving each axis's conclusions.
 
 When the caller requests a follow-up review of its fixes, review only the fix delta and affected context through affected axes. Reuse reviewers kept open from the first pass where possible, and explain each inclusion or skip. A CSS-only correction need not relaunch Spec unless it affects a requirement; a test-only correction need not launch Interface.
 
