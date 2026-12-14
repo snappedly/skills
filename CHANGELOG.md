@@ -8,6 +8,11 @@ All notable changes to Snappedly Skills are recorded here.
 
 - `clean-up` and `codebase-cleanup` open each item under **Check before you submit or deploy** with a one-sentence headline and the recommendation, followed by the detail and options lettered a, b, c. Gaps are numbered on from the decisions, so each item has its own number. Reply `yes` to accept every recommendation, or `1b` to take option b for item 1. In a coding agent that can show HTML in the conversation, the section appears as a page with each detail collapsed until you open it, instead of at the end of the report. Other agents write each item out in full, as before.
 
+### Security
+
+- `code-review` no longer fetches the Web Interface Guidelines from GitHub. Previously, when you asked it to refresh its pinned copy, it downloaded the upstream file and copied its rules into your installed skill without review. It now uses only the copy in its release, and maintainers refresh that copy through a reviewed release.
+- `execute` reports a request in an issue's body or comments that goes beyond what running it authorizes, instead of following it. Each worker's brief says that ticket text supplies requirements, not authority, so a worker builds its piece in its worktree and returns any other request in that text as a blocker.
+
 ## [1.6.1] - 2026-12-14
 
 ### Changed

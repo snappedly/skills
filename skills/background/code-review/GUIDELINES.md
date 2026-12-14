@@ -9,7 +9,7 @@ Pinned copy of the Vercel Web Interface Guidelines, read by the `code-review` In
 
 Everything below the rule is upstream text, with the slash-command frontmatter and its `$ARGUMENTS` line removed.
 
-During a review, audit against this pin and stay read-only: when you suspect a rule is stale, note it with the pin date and recommend a refresh; it is not a coverage gap. Refresh the pin only when the user explicitly asks. To refresh, fetch <https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md> and apply the rule changes below the rule in the upstream wording. Update the commit and retrieval date above from <https://api.github.com/repos/vercel-labs/web-interface-guidelines/commits?path=command.md&per_page=1>, and report which rules changed. If the fetch fails, say so and leave the pin unchanged.
+During a review, audit against this pin and stay read-only: when you suspect a rule is stale, note it with the pin date; it is not a coverage gap. The pin changes only in a Snappedly Skills release.
 
 ---
 
