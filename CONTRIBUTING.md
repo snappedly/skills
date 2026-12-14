@@ -34,6 +34,26 @@ Ask questions and discuss ideas in [Discussions](https://github.com/snappedly/sk
 - Each shared block listed in `SHARED_BLOCKS` in `scripts/validate-skills.py` appears exactly once in each file listed for it, between `<!-- shared: name -->` and `<!-- /shared: name -->` lines, and every copy is identical. Skills install as separate folders, so text that two skills share, such as the `prepare-delivery` steps in `deploy` and `submit`, is copied into each skill. Validation fails on a missing, duplicated, or differing copy, a malformed or unmatched marker, and a block `SHARED_BLOCKS` does not list. Edit one copy, then paste it over the others. To share new text, wrap each copy in markers and add the block to `SHARED_BLOCKS`.
 - `changelog.json` lists releases newest first, and each entry follows the rules in [Releases](#releases).
 
+## Refresh the Web Interface Guidelines pin
+
+`skills/background/code-review/GUIDELINES.md` holds a copy of the Vercel Web Interface Guidelines, pinned to one upstream commit. Installed skills never fetch the guidelines, so an upstream rule change reaches users only through a release. To refresh the pin:
+
+1. Find the latest upstream commit that changed `command.md`:
+
+   ```bash
+   gh api 'repos/vercel-labs/web-interface-guidelines/commits?path=command.md&per_page=1' --jq '.[0].sha'
+   ```
+
+2. Download `command.md` at that commit:
+
+   ```bash
+   curl -fsSL "https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/<sha>/command.md"
+   ```
+
+3. Replace the text below the horizontal rule in `GUIDELINES.md` with the downloaded text. Remove its slash-command frontmatter and its `$ARGUMENTS` line, and keep the rest of the upstream wording.
+4. Update the commit and the retrieval date at the top of `GUIDELINES.md`.
+5. Read the diff before you commit. The `code-review` Interface axis follows `GUIDELINES.md`, so a maintainer decides on anything other than an interface rule before it ships. List the changed rules in the changelog.
+
 ## Pull requests
 
 Changes reach `main` through a pull request, and validation must pass before it can merge. Describe the user-facing change, the skills affected, and the validation you ran. Keep unrelated workflow changes in separate pull requests. If a change alters invocation behavior, explain the intended implicit or explicit invocation policy in the pull request description.
