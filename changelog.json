@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.6.1",
+    "title": "Hindsight Reviews and Grill Proposals",
+    "changes": [
+      {
+        "type": "improvement",
+        "summary": "Code Review checks every change with hindsight for leftovers from earlier attempts and for shortcuts taken to make progress. Leftovers include code that is still wired in but that only a dropped approach needed. The agent running the review does this check itself, using what it knows from writing the change or from the workers' reports, and otherwise the branch's commit history. A review of a small change also looks for new code that repeats an existing helper. Execute workers now report the approaches they dropped and the shortcuts they took, so the review has that history."
+      },
+      {
+        "type": "improvement",
+        "summary": "Grill puts each decision to you as a numbered proposal: the answer it recommends, in one sentence, with the reason and lettered alternatives beneath it. Where your coding agent can show HTML in the conversation, the reason and alternatives stay collapsed until you open them. Elsewhere, Grill writes them out in full. Reply yes to accept every proposal, or yes, 3b to accept them all except proposal 3, which takes alternative b. Proposals you leave open return in the next round under the same numbers, and each round starts with one line on how Grill read your reply."
+      }
+    ]
+  },
+  {
     "version": "1.6.0",
     "title": "Build Local Removed",
     "changes": [

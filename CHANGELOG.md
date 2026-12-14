@@ -4,6 +4,8 @@ All notable changes to Snappedly Skills are recorded here.
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-14
+
 ### Changed
 
 - `code-review` checks every change with hindsight for leftovers from earlier attempts and shortcuts taken to make progress. Leftovers include code that is still wired in but that only a dropped approach needed. The agent running the review does this check itself. It draws on its own work in the session or on implementers' reports, and otherwise on the branch's commit log and the diff. A review of a small change also looks for missed reuse, such as new code that repeats an existing helper. `execute` workers report the approaches they dropped and the shortcuts they took, so the review has that history.
@@ -274,6 +276,7 @@ npx skills remove ask-snappedly cleanup-local deliver deslop frontend-design fro
 
 The command skips any skill you don't have. Add `-g` if you installed the skills globally. Then rerun `/setup-snappedly-skills` in each project. It updates references to renamed skills and proposes removing configuration that only the removed skills read.
 
+[1.6.1]: https://github.com/snappedly/skills/releases/tag/v1.6.1
 [1.6.0]: https://github.com/snappedly/skills/releases/tag/v1.6.0
 [1.5.6]: https://github.com/snappedly/skills/releases/tag/v1.5.6
 [1.5.5]: https://github.com/snappedly/skills/releases/tag/v1.5.5
