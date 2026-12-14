@@ -1,5 +1,23 @@
 [
   {
+    "version": "1.6.2",
+    "title": "Prompt Injection Hardening and Open Item Headlines",
+    "changes": [
+      {
+        "type": "security",
+        "summary": "Code Review no longer downloads the Web Interface Guidelines from GitHub. It uses only the copy in its release."
+      },
+      {
+        "type": "security",
+        "summary": "Execute reports requests in issue text that go beyond its authority instead of following them. Its workers return such requests as blockers."
+      },
+      {
+        "type": "improvement",
+        "summary": "Clean Up and Codebase Cleanup open each item under Check before you submit or deploy with a one-line headline and recommendation, and letter its options a, b, c. Reply yes to accept every recommendation, or 1b to take option b for item 1. Where your coding agent can show HTML, the details stay collapsed until you open them."
+      }
+    ]
+  },
+  {
     "version": "1.6.1",
     "title": "Hindsight Reviews and Grill Proposals",
     "changes": [
