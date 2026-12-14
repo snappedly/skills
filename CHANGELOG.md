@@ -7,6 +7,7 @@ All notable changes to Snappedly Skills are recorded here.
 ### Changed
 
 - `code-review` checks every change with hindsight for leftovers from earlier attempts and shortcuts taken to make progress. Leftovers include code that is still wired in but that only a dropped approach needed. The agent running the review does this check itself. It draws on its own work in the session or on implementers' reports, and otherwise on the branch's commit log and the diff. A review of a small change also looks for missed reuse, such as new code that repeats an existing helper. `execute` workers report the approaches they dropped and the shortcuts they took, so the review has that history.
+- `grill` puts each decision to you as a numbered proposal: the answer it recommends, in one sentence. Each proposal has a detail that holds the reason and lettered alternatives. In a host that can show HTML in the conversation, the detail stays collapsed until you open it. In other hosts, `grill` writes it out in full. Reply `yes` to accept every proposal, or `yes, 3b` to accept them all except proposal 3, which takes alternative b. A reply without `yes` settles only the proposals it names. The rest stay open and return in the next round under the same numbers. That round starts with one line on how `grill` read your reply. `grill` puts first the proposal whose rejection would change the most of the plan, and it reads what the plan touches before the first round. Previously, it asked each decision as a question followed by a recommended answer.
 
 ## [1.6.0] - 2026-11-04
 

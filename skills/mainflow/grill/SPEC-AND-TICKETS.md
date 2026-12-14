@@ -31,7 +31,7 @@ Plan: users export any report as CSV with the active filters applied, and large 
 
 ## Propose the tickets
 
-Ask the split question in grill's round format, with the split as the recommended answer and the proposed tickets listed under it: for each ticket, a title, the end-to-end behavior it delivers, and its blockers. The ticket boundaries are the user's decisions, so revise them until the user agrees.
+Propose the split in grill's round format, with the proposed tickets listed beneath the proposal, outside its detail, so they stay visible: for each ticket, a title, the end-to-end behavior it delivers, and its blockers. The ticket boundaries are the user's decisions, so revise them until the user agrees.
 
 ## Publish
 
