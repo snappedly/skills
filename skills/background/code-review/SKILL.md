@@ -14,9 +14,18 @@ Find the **standards sources** with a search of the whole repository for every d
 
 ## Choose review depth
 
-For a small, low-risk change, review in the current agent: inspect the full diff, including untracked files, and its affected context, compare it with the supplied requirements or the user's request, and check it against every standards source and, for a UI change, its accessibility and interaction concerns. Return one brief report of concrete findings and gaps. After a correction, recheck only the fix delta.
+For a small, low-risk change, review in the current agent: inspect the full diff, including untracked files, and its affected context, compare it with the supplied requirements or the user's request, check it against every standards source, look for missed reuse (new code that repeats an existing helper, or near-identical code added in two places), and, for a UI change, check its accessibility and interaction concerns. Return one brief report of concrete findings and gaps. After a correction, recheck only the fix delta.
 
 Read [INDEPENDENT-REVIEW.md](INDEPENDENT-REVIEW.md) and use its independent-axis process when the user or repository explicitly requires it, or for substantial cross-module changes or security or data-integrity risks. A small diff stays on the local path even when it touches a UI file, adds a test, or arrives as an explicit review request.
+
+## Hindsight
+
+On either depth, check the change with hindsight yourself, because a fresh reviewer lacks the change's history. Draw on what you know of the approaches dropped and shortcuts taken, from your own work in this session or from implementers' reports; otherwise infer them from the branch's commit log and the diff. Report each of these as a finding:
+
+- **Leftovers**: code from an earlier attempt, such as debug output, commented-out code, or unused imports, files, dependencies, or tests. Include code still wired in that only a dropped approach needed, such as a parameter, option, fallback, or layer of generality.
+- **Shortcuts**: a workaround taken to make progress, such as a hard-coded value, a cast that silences a type error, a swallowed error, a special case that only makes a test pass, a skipped or weakened test, or a TODO.
+
+Done when every changed file has been checked for both.
 
 ## UI audit
 

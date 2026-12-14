@@ -4,6 +4,10 @@ All notable changes to Snappedly Skills are recorded here.
 
 ## [Unreleased]
 
+### Changed
+
+- `code-review` checks every change with hindsight for leftovers from earlier attempts and shortcuts taken to make progress. Leftovers include code that is still wired in but that only a dropped approach needed. The agent running the review does this check itself. It draws on its own work in the session or on implementers' reports, and otherwise on the branch's commit log and the diff. A review of a small change also looks for missed reuse, such as new code that repeats an existing helper. `execute` workers report the approaches they dropped and the shortcuts they took, so the review has that history.
+
 ## [1.6.0] - 2026-11-04
 
 ### Removed
