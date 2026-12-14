@@ -4,6 +4,10 @@ All notable changes to Snappedly Skills are recorded here.
 
 ## [Unreleased]
 
+### Changed
+
+- `clean-up` and `codebase-cleanup` open each item under **Check before you submit or deploy** with a one-sentence headline and the recommendation, followed by the detail and options lettered a, b, c. Gaps are numbered on from the decisions, so each item has its own number. Reply `yes` to accept every recommendation, or `1b` to take option b for item 1. In a coding agent that can show HTML in the conversation, the section appears as a page with each detail collapsed until you open it, instead of at the end of the report. Other agents write each item out in full, as before.
+
 ## [1.6.1] - 2026-12-14
 
 ### Changed

@@ -23,14 +23,16 @@ Clean up and review the scoped changes, then show this run's edits. Leave cleanu
 6. **List open items.** Decisions are the open findings left for the user to decide. Gaps are everything left unverified: each open finding with a next action, each failing, deferred, or blocked check, each coverage gap, each missing review axis, each missing skill, and any unreviewed commits.
 
    <!-- shared: open-items -->
-   End the report with a horizontal rule and a **Check before you submit or deploy** heading, followed by two numbered lists: **Decisions needed** and **Gaps to check**. Write each item in plain language that someone who has not read the rest of the report can act on, and end it with your recommendation and the reason for it.
+   End the report with a horizontal rule and a **Check before you submit or deploy** heading, followed by two numbered lists: **Decisions needed** and **Gaps to check**. Number the gaps on from the last decision, so each item has its own number. Write each item in plain language that someone who has not read the rest of the report can act on. Open it with a **headline**, one sentence that names it, then your recommendation and the reason for it. When the recommendation picks an option, name that option in words as well as by letter, because the options may be collapsed. Follow with its **detail**, with the options lettered a, b, c:
 
-   - For a decision, say what is at stake and where, and list the options under it.
-   - For a gap, say what was not verified and where, why, and the risk. When there is more than one way to close it, such as rerunning a check, verifying by hand, or accepting the risk, list the options under it.
+   - For a decision, say what is at stake and where, and list the options.
+   - For a gap, say what was not verified and where, why, and the risk. When there is more than one way to close it, such as rerunning a check, verifying by hand, or accepting the risk, list the options.
 
-   Write "None" under an empty list's heading.
+   Write "None" under an empty list's heading. Unless both lists are empty, end the section with the ways to reply: `yes` accepts every recommendation, `1b` takes option b for item 1, and a reply without `yes` settles only the items it names.
+
+   When your instructions describe a way to show HTML in the conversation, show this section as one page instead of ending the report with it: each item's headline and recommendation visible, and its detail in a collapsed `<details>` element.
 
    When you later act on these items, report each one under its current status: **Done**, **Handed off** (with where it is tracked), **Accepted**, or **Still open**. Lead each item with its outcome. An item is done once its decision is applied or what it named is verified; a gap that someone else will verify is handed off.
    <!-- /shared: open-items -->
 
-   Done when the report ends with both lists, and every open finding and gap appears in one of them.
+   Done when the report shows both lists, and every open finding and gap appears in one of them.
